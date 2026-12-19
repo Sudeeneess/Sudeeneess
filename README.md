@@ -1,7 +1,5 @@
 # SUDEENEESS
 
-**Valeria Pleskova**
-
 Product Thinking · System Analysis · AI & Automation
 
 I explore the intersection of technology, design, and systems thinking to create meaningful digital products.
